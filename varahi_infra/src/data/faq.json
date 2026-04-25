@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "question": "What types of properties do you offer?",
+    "answer": "We specialize in open plots and townships with well-planned layouts, ideal for residential and investment purposes."
+  },
+  {
+    "id": 2,
+    "question": "Where are your properties located?",
+    "answer": "Our properties are strategically located near key areas in Guntur and Amaravati, offering excellent connectivity and growth potential."
+  },
+  {
+    "id": 3,
+    "question": "Do you provide assistance with legal documentation?",
+    "answer": "Yes, we guide our clients through all legal formalities, ensuring transparency and a smooth transaction process."
+  },
+  {
+    "id": 4,
+    "question": "Can I invest in plots remotely?",
+    "answer": "Absolutely! We provide end-to-end support, including virtual site visits and online documentation, for remote investors."
+  },
+  {
+    "id": 5,
+    "question": "What is the payment process for purchasing a plot?",
+    "answer": "We offer flexible payment plans. Our team will guide you through the options and help choose a plan that suits your needs."
+  },
+  {
+    "id": 6,
+    "question": "Do you offer post-purchase support?",
+    "answer": "Yes, our relationship with clients continues after the purchase. We assist with property development, approvals, and any other queries."
+  }
+]

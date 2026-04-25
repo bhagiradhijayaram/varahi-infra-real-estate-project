@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "type": "Residential Plots",
+    "description": "Invest in your future with our residential plots, ideal for building your dream home in a secure and well-planned community.",
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1761131611/3-min_wldftr.png",
+
+    "sectionName": "Explore Plots"
+  },
+  {
+    "id": 2,
+    "type": "Commercial Plots",
+    "description": "Strategically located commercial plots perfect for shops, offices, or mixed-use investments with high growth potential.",
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1761131611/2-min_jp5oby.png",
+    "sectionName": "Explore Plots"
+  },
+  {
+    "id": 3,
+    "type": "Agricultural Plots",
+    "description": "Premium agricultural land for farming, horticulture, or long-term investment opportunities with approved documentation.",
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1761131611/1-min_qteaub.png",
+    "sectionName": "Explore Plots"
+  }
+]

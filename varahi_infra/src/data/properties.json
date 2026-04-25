@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1761188574/road-with-trees-around_1_cprjm8.jpg",
+    "name": "Prime Locations",
+    "description": "Varahi Infra offers well-planned open plots, elegant villas, and modern apartments in prime, fast-growing locations with great connectivity. Whether you’re investing or building your dream home, our projects deliver high value, comfort, and convenience—with a commitment to quality, transparency, and timely delivery supported by dedicated customer care.",
+    "bgColor": "blue"
+  },
+  {
+    "id": 2,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762229473/photo-1587745890135-20db8c79b027_tajm3i.jpg",
+    "name": "Uncompromising Quality",
+    "description": "At Varahi Infra Townships, we prioritize superior construction quality in every project. From premium materials to precise execution and fine finishing, each detail reflects our commitment to excellence. Our CRDA-approved plots, villas, and apartments are built for durability, beauty, and strength—earning us a reputation as one of Andhra Pradesh’s most trusted real estate developers.",
+    "bgColor": "green"
+  },
+  {
+    "id": 3,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762229826/1_cr3ahh.jpg",
+    "name": "Post-Sales Support",
+    "description": "At Varahi Infra Townships, our commitment doesn’t end at handover. We offer continued customer support, assistance with property maintenance, and value-added services to ensure your villa, apartment, or open plot remains a rewarding investment long after purchase—giving you lasting peace of mind.",
+    "bgColor": "red"
+  },
+  {
+    "id": 4,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762230481/residential_plot-for-sale-mangalagiri-Guntur-plot_view_hei8wt.jpg",
+    "name": "CRDA Approved Plots",
+    "description": "At Varahi Infra Townships, we offer CRDA-approved plots in prime locations around Amaravathi , Guntur , Jonnalagadda and Vijayawada. With clear titles and government-approved layouts, your investment is safe, legal, and full of future potential. Build your dream home or make a smart investment with complete peace of mind.",
+    "bgColor": "#FAB12F"
+  },
+  {
+    "id": 5,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762229473/photo-1587745890135-20db8c79b027_tajm3i.jpg",
+    "name": "RERA Approved",
+    "description": "Invest in legally approved plots for a secure and hassle-free future. RERA ensures transparency, trust, and timely development. Perfect for building your dream home or future investment. Buy with confidence, grow with assurance.",
+    "bgColor": "purple"
+  }
+]

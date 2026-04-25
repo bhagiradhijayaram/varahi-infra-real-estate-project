@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "companyLogo": "https://images.unsplash.com/photo-1581091215367-5d09f0499db8?auto=format&fit=crop&w=400&q=80",
+    "description": "Investing in Varahi Infra’s open plots was seamless and transparent. The team guided me through layouts, and future growth potential highly recommended!",
+    "profileImage": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png",
+    "name": "Sravani",
+    "designation": "Investor",
+    "caseStudyUrl": "https://your-website.com/case-study/alice-johnson",
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "companyLogo": "https://images.unsplash.com/photo-1581091215367-5d09f0499db8?auto=format&fit=crop&w=400&q=80",
+    "description": "The plots in their township projects are well-planned and legal-approved. Great support throughout the buying process and excellent location choices.",
+    "profileImage": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png",
+    "name": "Raju Kumar",
+    "designation": "Investor",
+    "caseStudyUrl": "https://your-website.com/case-study/michael-smith",
+    "rating": 4
+  },
+  {
+    "id": 3,
+    "companyLogo": "https://images.unsplash.com/photo-1581091215367-5d09f0499db8?auto=format&fit=crop&w=400&q=80",
+    "description": "Varahi Infra made my investment journey hassle-free. Their plots have strong appreciation potential and transparent documentation.",
+    "profileImage": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png",
+    "name": "Venu",
+    "designation": "Investor",
+    "caseStudyUrl": "https://your-website.com/case-study/sophia-lee",
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "companyLogo": "https://images.unsplash.com/photo-1581091215367-5d09f0499db8?auto=format&fit=crop&w=400&q=80",
+    "description": "Buying a plot through Varahi Infra was smooth and professional. Excellent guidance on approvals and the community layout makes it a secure investment.",
+    "profileImage": "https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png",
+    "name": "Prabhakar Rao",
+    "designation": "Investor",
+    "caseStudyUrl": "https://your-website.com/case-study/david-kim",
+    "rating": 4
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762441196/WhatsApp_Image_2025-11-06_at_15.13.44_3a86026e_p6laqe.jpg",
+    "propertyName": "Sunset Open Plot",
+    "description": "A spacious open plot in a prime location with approved layout, wide roads, and greenery — ideal for residential or investment purposes."
+  },
+  {
+    "id": 2,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762441195/WhatsApp_Image_2025-11-06_at_15.22.24_a90f4732_ffcoty.jpg",
+    "propertyName": "Hillview Plot",
+    "description": "Strategically located plot offering scenic hill views and clear title, perfect for building your dream home or long-term investment."
+  },
+  {
+    "id": 3,
+    "image": "https://res.cloudinary.com/dasvdkncm/image/upload/v1762441195/WhatsApp_Image_2025-11-06_at_15.25.00_3c19d887_k6vpge.jpg",
+    "propertyName": "Green Acres Township",
+    "description": "Part of a sustainable township with wide roads, drainage, and landscaped surroundings, designed for modern living and future growth."
+  }
+]
